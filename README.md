@@ -3,9 +3,9 @@
 🚀  I'm **Back-End** Developer with solid knowledge based in Komotini, Greece.
 
 ## Skills  
-[![My Skills](https://skillicons.dev/icons?i=html,css)](https://skillicons.dev) 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,python)](https://skillicons.dev) 
-[![My Skills](https://skillicons.dev/icons?i=react,next)](https://skillicons.dev) 
+[![My Skills](https://skillicons.dev/icons?i=python,js)]
+[![My Skills](https://skillicons.dev/icons?i=django,fastapi)]
+[![My Skills](https://skillicons.dev/icons?i=react)](https://skillicons.dev) 
 [![My Skills](https://skillicons.dev/icons?i=tailwind)](https://skillicons.dev) 
 
 ## Contanct
